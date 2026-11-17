@@ -1,0 +1,17 @@
+[Desktop Entry]
+Type=Application
+Name=XVMP
+GenericName=Video Player
+Comment=Movie and Video Player for Linux
+Exec=xvmp %f
+Icon=org.tianwang.xvmp
+Terminal=false
+Categories=AudioVideo;Video;Player;
+MimeType=video/mp4;video/x-m4v;video/quicktime;video/x-ms-wmv;video/x-msvideo;video/x-matroska;video/webm;video/mpeg;video/mp2t;
+StartupNotify=true
+StartupWMClass=org.tianwang.xvmp
+Actions=new-window;
+
+[Desktop Action new-window]
+Name=New Window
+Exec=xvmp

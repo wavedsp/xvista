@@ -1,0 +1,17 @@
+[Desktop Entry]
+Type=Application
+Name=XVista
+GenericName=Image and Video Viewer
+Comment=Folder-focused image viewer and video player
+Exec=xvista %f
+Icon=org.tianwang.xvista
+Terminal=false
+Categories=Graphics;Viewer;AudioVideo;Video;Player;
+MimeType=image/jpeg;image/png;image/bmp;image/webp;image/avif;image/heic;image/heif;image/gif;image/tiff;image/jxl;image/vnd.radiance;image/x-exr;video/mp4;video/x-m4v;video/quicktime;video/x-ms-wmv;video/x-msvideo;video/x-matroska;video/webm;video/mpeg;video/mp2t;
+StartupNotify=true
+StartupWMClass=org.tianwang.xvista
+Actions=new-window;
+
+[Desktop Action new-window]
+Name=New Window
+Exec=xvista

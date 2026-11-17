@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gresources>
+  <gresource prefix="/org/tianwang/xvista/icons/scalable/actions">
+    <file alias="xvista-audio-volume-high-symbolic.svg">icons/audio-volume-high-symbolic.svg</file>
+    <file alias="xvista-audio-volume-muted-symbolic.svg">icons/audio-volume-muted-symbolic.svg</file>
+    <file alias="xvista-folder-open-symbolic.svg">icons/folder-open-symbolic.svg</file>
+    <file alias="xvista-folder-symbolic.svg">icons/folder-symbolic.svg</file>
+    <file alias="xvista-go-up-symbolic.svg">icons/go-up-symbolic.svg</file>
+    <file alias="xvista-image-x-generic-symbolic.svg">icons/image-x-generic-symbolic.svg</file>
+    <file alias="xvista-media-playback-pause-symbolic.svg">icons/media-playback-pause-symbolic.svg</file>
+    <file alias="xvista-media-playback-start-symbolic.svg">icons/media-playback-start-symbolic.svg</file>
+    <file alias="xvista-media-playback-stop-symbolic.svg">icons/media-playback-stop-symbolic.svg</file>
+    <file alias="xvista-media-seek-backward-symbolic.svg">icons/media-seek-backward-symbolic.svg</file>
+    <file alias="xvista-media-seek-forward-symbolic.svg">icons/media-seek-forward-symbolic.svg</file>
+    <file alias="xvista-media-skip-backward-symbolic.svg">icons/media-skip-backward-symbolic.svg</file>
+    <file alias="xvista-media-skip-forward-symbolic.svg">icons/media-skip-forward-symbolic.svg</file>
+    <file alias="xvista-pan-down-symbolic.svg">icons/pan-down-symbolic.svg</file>
+    <file alias="xvista-pan-up-symbolic.svg">icons/pan-up-symbolic.svg</file>
+    <file alias="xvista-video-x-generic-symbolic.svg">icons/video-x-generic-symbolic.svg</file>
+    <file alias="xvista-view-fullscreen-symbolic.svg">icons/view-fullscreen-symbolic.svg</file>
+  </gresource>
+  <gresource prefix="/org/tianwang/xvista/icons/scalable/apps">
+    <file>org.tianwang.xvista.svg</file>
+    <file>org.tianwang.xipv.svg</file>
+    <file>org.tianwang.xvmp.svg</file>
+  </gresource>
+</gresources>
