@@ -320,7 +320,8 @@ Window::~Window()
     for (auto& worker : workers_) if (worker.thread.joinable()) worker.thread.join();
     player_.reset();
     if (entryMenuParented_) entryMenu_.unparent();
-    unset_child();
+    //  GTK has already destroyed the window (and its tree) when it was closed; only a live one needs this
+    if (gobj()) unset_child();
 }
 
 void Window::buildMenu(const Glib::RefPtr<Gtk::Application>& application)
